@@ -1,0 +1,32 @@
+name: Java CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: 'maven'
+
+      - name: Ejecutar Checkstyle
+        run: mvn -B validate
+
+      - name: Ejecutar pruebas
+        run: mvn -B test
+
+      - name: Verificar cobertura
+        run: mvn -B verify
+
+      - name: Empaquetar
+        run: mvn -B package
