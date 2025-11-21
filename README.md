@@ -1,3 +1,15 @@
+PipeLine
+Primero el Linter verifica que el codigo cumpla unas reglas de estilo
+Despues se ejecutan las pruebas unitarias donde se realizan los tests y se verifican los casos correctos
+Despues se evalua el porcentaje de codigo que cubren las pruebas y si no pasan de un porcentaje minimo no se continua el Workflow
+Para finalizar, se hace el build que compila el codigo
+
+Act Exitoso
+<img width="623" height="125" alt="image" src="https://github.com/user-attachments/assets/f759569e-19b3-4c57-befa-085453b95464" />
+
+Act Fallido
+<img width="624" height="150" alt="image" src="https://github.com/user-attachments/assets/a4984c8a-f493-4cae-8556-dd668cd0894f" />
+
 - Parte 1
 
 1.La diferencia es que CI (Continuous deployment) se encarga de construir, compilar y testear el codigo para asegurar que su comportamiento es el correcto yel CD (Continuous Deployment) es la etapa que sigue del CI, donde el sistema empaqueta el codigo, lo prepara y tambien lo puede desplegar automaticamente
